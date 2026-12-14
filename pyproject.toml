@@ -1,0 +1,25 @@
+[project]
+name = "person-detection"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "natalia", email = "dabkowicznatalia@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "opencv-python>=5.1.0.95",
+    "ultralytics>=8.4.237",
+]
+
+[project.scripts]
+person-detection = "person_detection:main"
+
+[build-system]
+requires = ["uv_build>=0.11.28,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
